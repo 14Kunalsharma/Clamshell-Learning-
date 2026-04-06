@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clamshell</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+
+<body class="background">
+
+<div class="front-page-container">
+
+    <div class="background-img">
+        <img src="assets/Group 6.png" alt="background">
+    </div>
+
+    <!-- Login Button -->
+    <div class="front-page-login-button-div">
+        <button class="login-button" id="show-login-btn">
+            Login
+        </button>
+    </div>
+
+    <!-- Login Box -->
+    <div class="login-form-hidden" id="login-box">
+
+        <form class="login-form">
+            <input class="login-field" type="text" id="user-id" placeholder="User ID">
+            <input class="login-field" type="password" id="password" placeholder="Password">
+            <p id="error-message" class="error-msg"></p>
+        </form>
+
+        <!-- Continue -->
+        <button class="login-button continue-btn" id="continue-btn">
+            Continue
+        </button>
+
+        <!-- OR -->
+        <div class="or-divider">OR</div>
+
+        <!-- Google SSO -->
+        <div id="g_id_onload"
+            data-client_id="1058098144986-qdneil600aqalteionkm234k4m3gi588.apps.googleusercontent.com"
+            data-callback="handleGoogleSSO"
+            data-auto_prompt="false">
+        </div>
+
+        <div class="g_id_signin"
+            data-type="standard"
+            data-size="large"
+            data-theme="outline">
+        </div>
+
+    </div>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+
